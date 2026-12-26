@@ -1,0 +1,8 @@
+-std=c23
+-Wall
+-Wextra
+-g
+-IEngine/src
+-IApp/src
+-MMD
+-MP
